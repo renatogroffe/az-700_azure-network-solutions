@@ -3,6 +3,10 @@ Conteúdos gratuitos e série de lives sobre o exame Design and Implement Micros
 
 Tópicos: Microsoft Azure, Virtual Networks, Firewalls, Load Balancing, Segurança, Monitoramento, Infra, Containers, Kubernetes, Grafana, Prometheus...
 
+Referências úteis:
+* Testes de velocidade com o Azure: https://www.azurespeed.com/Azure/Latency?regions=brazilsouth
+* Cursos e Certificações Gratuitos da Cisco: https://www.netacad.com/
+
 ---
 
 ## Design and Implement Microsoft Azure Network Solutions
