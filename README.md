@@ -12,6 +12,7 @@ Referências úteis:
 * Linux Foundation - Introduction to Linux (LFS101): https://training.linuxfoundation.org/training/introduction-to-linux/
 * Grafana Learn: https://grafana.com/docs/learning-hub/
 * Calculadora de IP (IPv4, IPv6): https://www.iptp.net/pt_PT/iptp-tools/ip-calculator/
+* Escola SENAI Suíço-Brasileira "Paulo Ernesto Tolle": https://www.sp.senai.br/unidade/suicobrasileira/
 
 ---
 
