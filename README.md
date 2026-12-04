@@ -8,7 +8,7 @@ Referências úteis:
 * Cursos e Certificações Gratuitos da Cisco: https://www.netacad.com/
 * Cisco Networking Basics (Treinamento/Certificação Gratuitos): https://www.netacad.com/courses/networking-basics?courseLang=en-US
 * Linux Foundation - Certificações Gratuitas: https://training.linuxfoundation.org/full-catalog/?_sfm_price=0
-
+* Calculadora de IP (IPv4, IPv6): https://www.iptp.net/pt_PT/iptp-tools/ip-calculator/
 
 ---
 
