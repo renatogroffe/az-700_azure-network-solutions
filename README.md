@@ -16,4 +16,4 @@ Referências úteis:
 
 | **Assunto** | **Documentação** | **YouTube** |
 |-------------|------------------|-------------|
-| Introduction to Azure Virtual Networks | [**Microsoft Learn**](https://learn.microsoft.com/en-us/training/modules/introduction-to-azure-virtual-networks/) | [**Live 1**](https://www.youtube.com/watch?v=EbERBr_RTD0) |
+| Introduction to Azure Virtual Networks (Fundamentos, VNets, Subnets...) | [**Microsoft Learn**](https://learn.microsoft.com/en-us/training/modules/introduction-to-azure-virtual-networks/) | [**Live 1**](https://www.youtube.com/watch?v=EbERBr_RTD0) |
